@@ -3,7 +3,7 @@ import Header from './components/Header';
 import Hero from './components/Hero';
 import About from './components/About';
 import WhyChooseUs from './components/WhyChooseUs';
-import Results from './components/Results';
+// import Results from './components/Results';
 import HowToStart from './components/HowToStart';
 import Footer from './components/Footer';
 import Features from './components/Feature';
@@ -19,7 +19,7 @@ function App() {
                 <WhyChooseUs />
                 <Features />
                 <OnlineCoaching />
-                <Results />
+                {/* <Results /> */}
                 <HowToStart />
             </main>
             <Footer />
