@@ -1,25 +1,30 @@
-import logo from './logo.svg';
-import './App.css';
+import React from 'react';
+import Header from './components/Header';
+import Hero from './components/Hero';
+import About from './components/About';
+import WhyChooseUs from './components/WhyChooseUs';
+import Results from './components/Results';
+import HowToStart from './components/HowToStart';
+import Footer from './components/Footer';
+import Features from './components/Feature';
+import OnlineCoaching from './components/OnlineCoaching';
 
 function App() {
-  return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
-  );
+    return (
+        <div className="landing-page font-sans antialiased">
+            <Header />
+            <main>
+                <Hero />
+                <About />
+                <WhyChooseUs />
+                <Features />
+                <OnlineCoaching />
+                <Results />
+                <HowToStart />
+            </main>
+            <Footer />
+        </div>
+    );
 }
 
 export default App;
